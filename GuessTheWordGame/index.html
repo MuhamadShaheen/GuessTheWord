@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Hangman Game</title>
+  </head>
+  <body>
+    <div class="app-container">
+      <div class="title">
+        <h1>Guess The Word Game</h1>
+      </div>
+      <div class="game">
+        <div class="game-main">
+          <div class="tries">
+            <div class="try">
+              <h3>Try 1</h3>
+              <div class="letters">
+                <input type="text" class="letter" maxlength="1" order-index="0" />
+                <input type="text" class="letter" maxlength="1" order-index="0"/>
+                <input type="text" class="letter" maxlength="1" order-index="0"/>
+                <input type="text" class="letter" maxlength="1" order-index="0"/>
+                <input type="text" class="letter" maxlength="1" order-index="0"/>
+              </div>
+            </div>
+            <div class="try">
+              <h3>Try 2</h3>
+              <div class="letters">
+                <input type="text" class="letter" maxlength="1" />
+                <input type="text" class="letter" maxlength="1" />
+                <input type="text" class="letter" maxlength="1" />
+                <input type="text" class="letter" maxlength="1" />
+                <input type="text" class="letter" maxlength="1" />
+                <input type="text" class="letter" maxlength="1" />
+                <input type="text" class="letter" maxlength="1" />
+                <input type="text" class="letter" maxlength="1" />
+                <input type="text" class="letter" maxlength="1" />
+                <input type="text" class="letter" maxlength="1" />
+              </div>
+            </div>
+            <div class="try">
+              <h3>Try 3</h3>
+              <div class="letters">
+                <input type="text" class="letter" maxlength="1" />
+                <input type="text" class="letter" maxlength="1" />
+                <input type="text" class="letter" maxlength="1" />
+                <input type="text" class="letter" maxlength="1" />
+                <input type="text" class="letter" maxlength="1" />
+              </div>
+            </div>
+            <div class="try">
+              <h3>Try 4</h3>
+              <div class="letters">
+                <input type="text" class="letter" maxlength="1" />
+                <input type="text" class="letter" maxlength="1" />
+                <input type="text" class="letter" maxlength="1" />
+                <input type="text" class="letter" maxlength="1" />
+                <input type="text" class="letter" maxlength="1" />
+              </div>
+            </div>
+            <div class="try">
+              <h3>Try 5</h3>
+              <div class="letters">
+                <input type="text" class="letter" maxlength="1" />
+                <input type="text" class="letter" maxlength="1" />
+                <input type="text" class="letter" maxlength="1" />
+                <input type="text" class="letter" maxlength="1" />
+                <input type="text" class="letter" maxlength="1" />
+              </div>
+            </div>
+          </div>
+          <div class="key-colors-info">
+            <div class="key">
+              <div class="color green"></div>
+              <div class="key-info">Letter is Right And in Place</div>
+            </div>
+            <div class="key">
+              <div class="color orange"></div>
+              <div class="key-info">Letter is Right But not in Place</div>
+            </div>
+            <div class="key">
+              <div class="color red"></div>
+              <div class="key-info">Letter is Wrong</div>
+            </div>
+          </div>
+        </div>
+        <div class="game-check">
+          <button class="check-word">Check</button>
+          <button class="hint-word">2 Hints</button>
+        </div>
+      </div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
